@@ -16,13 +16,9 @@ Includes a requirements.txt with libraries that promote Django best practices, s
 Deployment
 ----------
 
-Included is a Fabric file that assumes you use your SSH configuration file to
-manage your SSH keys.
-
-Configuration
--------------
-
-Baked in gunicorn, nginx, and supervisor configurations.
+    $ heroku create
+    $ heroku config:set APP_ENVIRONMENT=production
+    $ git push heroku master
 
 Get started
 -----------
