@@ -18,6 +18,8 @@ Deployment
 
     $ heroku create
     $ heroku config:set APP_ENVIRONMENT=production
+    $ heroku config:set AWS_ACCESS_KEY_ID=XXX
+    $ heroku config:set AWS_SECRET_ACCESS_KEY=XXX
     $ git push heroku master
 
 Get started
