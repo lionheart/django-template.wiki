@@ -29,4 +29,4 @@ Get started
 
 To start a new Django project called `project_name`, run the following.
 
-    django-admin.py startproject -e md,ngx,ini,conf --template=https://github.com/lionheart/django-template/archive/django-1.6.zip project_name
+    django-admin.py startproject -e md,ngx,ini,conf --template=https://github.com/lionheart/django-template/archive/django-1.7.zip project_name
