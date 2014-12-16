@@ -8,7 +8,6 @@ Includes a requirements.txt with libraries that promote Django best practices, s
 
 * South, for database migrations.
 * Django storages, for support with many file storage backends.
-* Fabric, for easy deployments.
 * Django Devserver, for a great replacement to the built in Django runserver command.
 * Django Debug Toolbar, for an easy to use toolbar with fantastic profiling information.
 * Statictastic, for an easy way to sync static media to your storage backends.
