@@ -20,7 +20,6 @@ Deployment
     $ heroku config:set AWS_SECRET_ACCESS_KEY=XXX
     $ heroku config:set AWS_STORAGE_BUCKET_NAME=XXX
     $ git push heroku master
-    $ heroku run python manage.py syncmedia
 
 Get started
 -----------
