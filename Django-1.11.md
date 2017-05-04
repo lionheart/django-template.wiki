@@ -8,8 +8,6 @@ Includes a requirements.txt with libraries that promote Django best practices, s
 
 * [Django storages](http://django-storages.readthedocs.org/en/latest/), for support with many file storage backends.
 * [Fabric](http://docs.fabfile.org/en/1.6/), for easy deployments.
-* [Django Devserver](https://github.com/dcramer/django-devserver), for a great replacement to the built in Django runserver command.
-* [Django Debug Toolbar](https://github.com/django-debug-toolbar/django-debug-toolbar), for an easy to use toolbar with fantastic profiling information.
 * [Statictastic](https://github.com/lionheart/django-statictastic), for an easy way to sync static media to your storage backends.
 
 Deployment
