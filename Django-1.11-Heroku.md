@@ -18,7 +18,7 @@ Heroku Setup
 
    Or:
 
-       heroku create
+       heroku apps:create HEROKU-PROJECT-NAME
 
 2. Add the PostgreSQL addon.
 
