@@ -1,3 +1,4 @@
+* [Django 2.0](https://github.com/lionheart/django-template/wiki/Django-2.0)
 * [Django 1.9 / Heroku](https://github.com/lionheart/django-template/wiki/Django-1.9-Heroku)
 * [Django 1.9](https://github.com/lionheart/django-template/wiki/Django-1.9)
 * [Django 1.8 / Heroku](https://github.com/lionheart/django-template/wiki/Django-1.8-Heroku)
