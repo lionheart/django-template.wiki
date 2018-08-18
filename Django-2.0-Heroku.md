@@ -38,6 +38,10 @@ Heroku Setup
        heroku config:set AWS_STORAGE_BUCKET_NAME=XXX
        heroku config:set DISABLE_COLLECTSTATIC=1
 
+5. Create the base `User` migration.
+
+       ./manage.py makemigrations app
+
 Get started
 -----------
 
